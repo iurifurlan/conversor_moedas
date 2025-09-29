@@ -1,0 +1,17 @@
+name: conversor_moedas
+description: Um app simples de conversão de moedas.
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+  shared_preferences: ^2.2.2
+  intl: ^0.18.1
+
+flutter:
+  uses-material-design: true
+
